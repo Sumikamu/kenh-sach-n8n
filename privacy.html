@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư - Kenh Sach n8n</title>
+<style>
+body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;color:#1f2328;background:#fff}
+h1{font-size:26px;margin-bottom:4px}
+h2{font-size:19px;margin-top:28px}
+a{color:#0969da}
+code{font-size:14px}
+</style>
+</head>
+<body>
+<h1>Chính sách quyền riêng tư</h1>
+<p>Kenh Sach n8n. Cập nhật ngày 2026-11-29.</p>
+
+<h2>Công cụ này làm gì</h2>
+<p>Kenh Sach n8n chạy trên máy tính của chủ kênh. Nó dùng YouTube API Services để tải video lên kênh YouTube của chính chủ kênh. Người dùng duy nhất là chủ kênh.</p>
+
+<h2>Dữ liệu công cụ truy cập</h2>
+<p>Chủ kênh cấp quyền qua màn hình đăng nhập Google. Sau bước đó, công cụ giữ một mã truy cập OAuth với các quyền YouTube sau: <code>youtube</code>, <code>youtube.upload</code>, <code>youtube.force-ssl</code>, <code>youtubepartner</code>, <code>youtubepartner-channel-audit</code>. Công cụ chỉ dùng mã này vào ba việc:</p>
+<ul>
+<li>tải lên file video, tiêu đề, mô tả và thẻ mà chủ kênh tự chuẩn bị;</li>
+<li>đặt chế độ riêng tư hay công khai, nhãn nội dung tổng hợp và nhãn không dành cho trẻ em cho video vừa tải;</li>
+<li>đọc danh sách danh mục video của YouTube.</li>
+</ul>
+<p>Công cụ không đọc bình luận, số liệu xem, danh sách người đăng ký hay dữ liệu của người dùng YouTube khác.</p>
+
+<h2>Nơi lưu dữ liệu</h2>
+<p>Mã truy cập và mã làm mới nằm trong cơ sở dữ liệu của n8n trên máy chủ kênh, và n8n mã hóa chúng. Mỗi lần đăng xong, công cụ ghi ID video YouTube vào nhật ký trên cùng máy. n8n tự xóa dữ liệu các lượt chạy sau 168 giờ. Công cụ không có máy chủ riêng và không gửi dữ liệu lên cơ sở dữ liệu nào trên mạng.</p>
+
+<h2>Chia sẻ dữ liệu</h2>
+<p>Dữ liệu chỉ đi tới Google và YouTube qua YouTube API Services. Công cụ không bán hay chia sẻ dữ liệu cho bên thứ ba và không dùng dữ liệu cho quảng cáo. Nó cũng không hiện quảng cáo và không cho bên thứ ba chèn nội dung.</p>
+
+<h2>Dữ liệu trên thiết bị</h2>
+<p>Công cụ lưu mã truy cập và nhật ký đăng trên máy tính của chủ kênh, như mục “Nơi lưu dữ liệu” mô tả. Giao diện n8n dùng cookie đăng nhập riêng, chỉ trong trình duyệt của chủ kênh. Hai trang web này là trang tĩnh: chúng không đặt cookie và không gắn công cụ thống kê.</p>
+
+<h2>Xóa dữ liệu và thu hồi quyền</h2>
+<p>Chủ kênh xóa credential YouTube trong n8n thì mã truy cập biến mất khỏi máy. Ngoài cách đó, người dùng có thể thu hồi quyền của Kenh Sach n8n bất cứ lúc nào tại trang cài đặt bảo mật của Google: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.</p>
+
+<h2>Chính sách của Google</h2>
+<p>Dữ liệu đi qua Google tuân theo <a href="http://www.google.com/policies/privacy">Chính sách quyền riêng tư của Google</a> (http://www.google.com/policies/privacy).</p>
+
+<h2>Liên hệ</h2>
+<p>Câu hỏi hay khiếu nại về quyền riêng tư xin gửi tới địa chỉ email hỗ trợ mà Google hiện trên màn hình xin quyền khi đăng nhập vào Kenh Sach n8n.</p>
+
+<p><a href="index.html">Trang chủ</a></p>
+</body>
+</html>
